@@ -4,9 +4,13 @@ A TC39 proposal to make available default, well-defined, locale-independent beha
 for the Intl APIs for which no stable (`zxx`) behaviour is proposed in the
 [Stable Formatting](https://github.com/tc39/proposal-stable-formatting) proposal
 
-**Stage:** 0
+**Stage:** 1
 
 **Champions:** Eemeli Aro, Henri Sivonen
+
+**Presentations**:
+- Stage 1 (2026-05):
+  [Slides](https://docs.google.com/presentation/d/1xPQ6WDDYf2MYCLPxFlaRBKARPWhaZ7fVCPFA8e6xRaY/edit?usp=sharing)
 
 ## Motivation
 
